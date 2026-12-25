@@ -1,0 +1,8 @@
+{
+  "description": "Página de vendas do infoproduto Receitas Naturais da Mana Tina, especialista Cristal Mana Tina Cris.",
+  "entry": "index.html",
+  "name": "Receitas Naturais da Mana Tina — Página de Vendas",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "receitas-naturais-da-mana-tina-pagina-de-vendas"
+}
